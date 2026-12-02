@@ -3,7 +3,7 @@ FROM node:22-alpine
 # Install xdg-utils (BTCPay Server mod)
 RUN apk add --no-cache bash xdg-utils git
 # Install Shopify CLI globally (BTCPay Server mod)
-RUN npm install -g @shopify/cli@4.4.0
+RUN npm install -g @shopify/cli@5.1.0
 RUN shopify config autoupgrade off
 
 EXPOSE 3000

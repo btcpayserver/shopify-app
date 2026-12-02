@@ -8,7 +8,7 @@ app.post('/deploy', (req, res) => {
         {
             env: 
             {
-                "SHOPIFY_CLI_PARTNERS_TOKEN":  req.body.cliToken,
+                "SHOPIFY_SERVICE_ACCOUNT_TOKEN":  req.body.cliToken,
                 "CLIENT_ID": req.body.clientId,
                 "PLUGIN_URL": req.body.pluginUrl,
                 "APP_NAME": req.body.appName
